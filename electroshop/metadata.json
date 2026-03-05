@@ -1,0 +1,5 @@
+{
+  "name": "ElectroShop",
+  "description": "A modern electronics e-commerce store with user auth, cart, and order processing.",
+  "requestFramePermissions": []
+}
